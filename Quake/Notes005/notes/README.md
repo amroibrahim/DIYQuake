@@ -116,7 +116,7 @@ Before we move on, there is a small detail, the data type ```qboolean``` is just
 typedef enum { false, true }    qboolean;
 ```
 
-You might wonder why they didn't just use ```bool``` data type in the world? Why the new data type? The truth is in [C89/90](https://en.wikipedia.org/wiki/ANSI_C), bool was not a standard data type, and it was introduced in C99 (1999), a few years later after Quake release.     
+You might wonder why they didn't just use ```bool``` data type? Why create new data type? The truth is in [C89/90](https://en.wikipedia.org/wiki/ANSI_C), bool was not a standard data type, and it was introduced in C99 (1999), a few years later after Quake release.     
 
 ``` cpp
 model_t *Mod_LoadModel (model_t *mod, qboolean crash)
