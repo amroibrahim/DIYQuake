@@ -89,7 +89,7 @@ Now, let's re-write this to compare the same values but just casting it to an in
 
 Casting to int has only a single comparison call to know if the value matches what we are looking for, while the char array versions need four comparisons to check for a match.
 
-Before we jump into the code, let's talk a little about the Model skin! The model is just a texture; if you are new to computer graphics, a ```texture``` is just an image that we apply on a 3D model to give it more details and a more realistic look. The process of applying / mapping this image to a model is called [texture mapping](https://en.wikipedia.org/wiki/Texture_mapping). We will talk about that in detail in a later note.
+Before we jump into the code, let's talk a little about the Model skin! The model skin is just a texture; if you are new to computer graphics, a ```texture``` is just an image that we apply on a 3D model to give it more details and a more realistic look. The process of applying / mapping this image to a model is called [texture mapping](https://en.wikipedia.org/wiki/Texture_mapping). We will talk about that in detail in a later note.
 
 If you have a hard time understanding or visualizing how a 2D image gets mapped to a 3D model, here are great examples that would help!
 
